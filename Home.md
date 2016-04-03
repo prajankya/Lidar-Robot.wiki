@@ -4,5 +4,5 @@ This page is just a **Table of Contents**
 
 Please follow the wiki in the **sidebar on _Right_**
 
-- Introduction
-- The Process we went through
+- [Introduction](https://github.com/prajankya/Lidar-Robot/wiki/Introduction)
+- [The Process we went through](https://github.com/prajankya/Lidar-Robot/wiki/The-Process-we-went-Through)
