@@ -24,3 +24,13 @@ In this process black box is elaborated and inner __FUNCTIONS__ are derived.
 This is how our white box looks like,
 
 ![White box Image](https://raw.githubusercontent.com/wiki/prajankya/Lidar-Robot/white_box.png)
+
+Every Block in the _white box_ is a function to be carried out by the system. This way now __We are looking at the bigger picture__ 
+Signal is __The Environment__ or the surrounding to be _scanned_ or _sensed_.
+So __Sensing__ is a __function__.
+Similarly all the blocks are functions to be carried on by the system.
+
+Each function is to carried by a device in the system, either one or many. So for the Example above, the _Sensing_ function is to be carried on by a _sensor_.
+
+This choosing of exact component from its function is done based on  Morphological Chart.
+
