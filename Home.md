@@ -6,3 +6,4 @@ Please follow the wiki in the **sidebar on _Right_**
 
 - [Introduction](https://github.com/prajankya/Lidar-Robot/wiki/Introduction)
 - [The Process we went through](https://github.com/prajankya/Lidar-Robot/wiki/The-Process-we-went-Through)
+- [Next >> Functional Analysis](https://github.com/prajankya/Lidar-Robot/wiki/Functional-Analysis)
