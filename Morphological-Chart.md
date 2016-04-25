@@ -2,8 +2,15 @@ Every function in _Functional Analysis_ are analyzed with possible solutions and
 
 ##Sensing
 
-Obstacle Detection
+###Obstacle Detection
 
-solution 1 | solution 2 | solution 3
----------------
+Solution 1 | Solution 2 | Solution 3
+------|----|-----
 IR | Lidar | Proximity
+
+###Position/Orientation
+
+Solution 1 | Solution 2 | Solution 3
+------|----|-----
+Gyro | Magnetometer | IMU
+
