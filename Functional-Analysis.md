@@ -22,3 +22,5 @@ which are the processed outputs of the system.
 After the black box, the next step is to generate white box.
 In this process black box is elaborated and inner __FUNCTIONS__ are derived.
 This is how our white box looks like,
+
+![White box Image](https://raw.githubusercontent.com/wiki/prajankya/Lidar-Robot/white_box.png)
