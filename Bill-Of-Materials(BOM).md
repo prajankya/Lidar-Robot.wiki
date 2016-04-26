@@ -27,7 +27,7 @@ L-clamp|4|Fabricated
 Studs 2 1/2|35|Asian hardware
 Studs  150mm|4|rupa metals
 Base board|2|Fabricated
-Nuts(M4) and Bolts(M4)|78|Asian hardware
+Screws and Nuts(M4)|78|Asian hardware
 OMNI shaft|4|rupa metals
 motor shaft|4|rupa metals
 Timer pulley sleeve|8|Fabricated
