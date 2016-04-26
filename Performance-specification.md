@@ -9,10 +9,22 @@
  * L3G4200D: Gyroscope
    * Measurement range:± 500 dps
  * ADXL345- Digital accelerometer
+   * Output resolution: 12 bits for ±8 g range
+   * Measurement range: ± 2 ±4 ±6 ±8 ±16 g
  * HMC5883L 3 axis Digital compass
-
+   * Sensitivity: 220 to 1370 ISB /gauss
 
 * Intel NUC DN2820
  * Processor: Intel Celeron Processor N2820
  * RAM : 1 GB
  * HDD : 500GB
+
+* Power supply
+ * Lithium polymer - (11.2V 5.5A)
+ * UBEC - Input 24V Output 12V with 5A
+* Screw & Nut
+ * M4 for C Clamps
+ * M3 for other fastening
+ * M2 for Lidar Mounting
+* Material for base
+ * Acrylic sheet with 6 mm thickness
