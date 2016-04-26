@@ -24,7 +24,7 @@ Power conditioning | Transformer filter circuit | __Battery Eliminator circuit__
 Sub function|Solution 1|Solution-2 | Solution-3 | Reason to choose
 ------|----|-----|------|----------
 Receiving commands | __Arduino__ | Microprocessor | FPGA | It is very easy to use and works well with other circuits(Have 5v I/O and Protection on every pin)
-Amplifying | H-bridge | Relay operated | __Motor driver __ | It is a compact module specifically made for this very purpose.
+Amplifying | H-bridge | Relay operated | __Motor driver__ | It is a compact module specifically made for this very purpose.
 Converting electrical to Mechanical | solenoid | __Motor__ || Motor is Powerful and rotary, hence better than solenoid
 
 
