@@ -1,11 +1,13 @@
 Every function in _Functional Analysis_ are analyzed with possible solutions and collected in this Morphological Chart.
 
 ##Sensing
-Subfunction | Solution 1 | Solution 2 | Solution 3
-------|----|-----|------
-Obstacle Detection | IR | Lidar | Proximity
-Position/Orientation | Gyro | Magnetometer | IMU
-Surrounding Sensing | LIDAR | Kinect | Image Processing
+Sub function|Solution 1|Solution-2 | Solution-3 | Reason to choose
+------|----|-----|------|----------
+Surrounding Sensing | __Lidar__ | Kinect | Image Processing | More accurate and less processing required to get a 2D map.
+Obstacle Detection | Tactile Sensor | __Lidar__ | Proximity | Lidar is accurate with same sensor for surrounding, hence decreasing individual sensor cost
+Orientation | Gyroscope | Magnetometer | __IMU__ | IMU contains all three sensors as Accelerometer, magnetometer and gyroscope. We get better combined output with sensor fusion
+Odometry | __Castor Radial Sensor__ | Optical Flow Sensors | Rotary Encoder | This sensor is perfect for measuring Radius and Theta values, and more reliable and accurate than others
+
 
 ##Processing
 ###Signal  Receiving
