@@ -33,3 +33,8 @@ Sub function|Solution 1|Solution-2 | Solution-3 | Reason to choose
 ------|----|-----|------|----------
 Between motor and base | L Clamp | __C Clamp__ | Screw and Nuts | C clamps are holding motor as well as base plate together
 Between  two acrylic sheet | __C Clamp__ | Screws and Nuts | Studs and screws | C clamps are holding both plates and Motors as said above
+
+
+After this, we revise all the solutions to combine and integrate in one.
+
+[Next >> Morphological Chart Revision 2}(https://github.com/prajankya/Lidar-Robot/wiki/Morphological-Chart-Revision-2)
