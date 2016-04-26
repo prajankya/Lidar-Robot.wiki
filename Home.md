@@ -13,6 +13,7 @@ Please follow the wiki in the **sidebar on _Right_**
 - [Performance Specification](https://github.com/prajankya/Lidar-Robot/wiki/Performance-specification)
 - [Production Drawings](https://github.com/prajankya/Lidar-Robot/wiki/Production-Drawings)
 - Work Breakdown Structure
+- [Bill Of Materials](https://github.com/prajankya/Lidar-Robot/wiki/Bill-Of-Materials(BOM))
 - Price comparison and Market analysis
 - Fabrication
 - Castor Universal Feedback
