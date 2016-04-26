@@ -10,7 +10,7 @@
    * Measurement range:± 500 dps
  * ADXL345- Digital accelerometer
    * Output resolution: 12 bits for ±8 g range
-   * Measurement range: ± 2 ±4 ±6 ±8 ±16 g
+    * Measurement range: ± 2 ±4 ±6 ±8 ±16 g
  * HMC5883L 3 axis Digital compass
    * Sensitivity: 220 to 1370 ISB /gauss
 
