@@ -7,4 +7,4 @@
 
 * IMU [GY80]
  * L3G4200D: Gyroscope
- * Measurement range:± 500 dps
+  * Measurement range:± 500 dps
