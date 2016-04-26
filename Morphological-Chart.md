@@ -1,6 +1,6 @@
 Every function in _Functional Analysis_ are analyzed with possible solutions and collected in this Morphological Chart.
 
-##Sensing
+###Sensing
 Sub function|Solution 1|Solution-2 | Solution-3 | Reason to choose
 ------|----|-----|------|----------
 Surrounding Sensing | __Lidar__ | Kinect | Image Processing | More accurate and less processing required to get a 2D map.
@@ -8,9 +8,7 @@ Obstacle Detection | Tactile Sensor | __Lidar__ | Proximity | Lidar is accurate 
 Orientation | Gyroscope | Magnetometer | __IMU__ | IMU contains all three sensors as Accelerometer, magnetometer and gyroscope. We get better combined output with sensor fusion
 Odometry | __Castor Radial Sensor__ | Optical Flow Sensors | Rotary Encoder | This sensor is perfect for measuring Radius and Theta values, and more reliable and accurate than others
 
-
-##Processing
-###Signal  Receiving
-Solution 1 | Solution 2 | Solution 3
-------|----|-----
-Atmel | Intel NUC | Raspberry Pi
+###Processing
+Sub function|Solution 1|Solution-2 | Solution-3 | Reason to choose
+------|----|-----|------|----------
+Signal  Receiving | Atmel | __Intel NUC__ | Raspberry Pi | It is a complete intel x86 CPU, making it much more powerful, with ram and wifi and Hard-disk.
