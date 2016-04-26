@@ -15,7 +15,7 @@ Please follow the wiki in the **sidebar on _Right_**
 - Testing Plan
 - Work Breakdown Structure
 - [Bill Of Materials](https://github.com/prajankya/Lidar-Robot/wiki/Bill-Of-Materials(BOM))
-- Price comparison and Market analysis
+- [Price comparison and Market analysis](https://github.com/prajankya/Lidar-Robot/wiki/Price-comparison-and-Market-analysis)
 - Fabrication
 - Castor Universal Feedback
 - Revisions
