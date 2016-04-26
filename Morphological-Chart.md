@@ -16,5 +16,5 @@ Generating Maps | Global Planner | Hector Mapping | __OpenSLAM GMapping__ | Open
 Localization | __AMCL__ | Hector Localization | MRPT Localization | Advanced Monte Carlo Localization works well with Gmapping based Maps and also gets much more accurate results.
 Managing Whole System | Player-Stage | Custom Program | __ROS__ | ROS has many advantages over others
 Storage | Cloud | __Hard Drives__ | SD Card | Hard drives are much more robust to use and widely popular because of there performance
-Communication | Wired | __Wireless__ ||Wireless is better for larger area
+Communication | __Wireless__ | Wired ||Wireless is better for larger area
 Communication to Remote GUI | RF | IR | __WIFI__ | Wireless communication with wifi is robust and long range
