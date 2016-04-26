@@ -1,0 +1,10 @@
+*Rplidar
+*  Range: 0.2 m(min)
+*  6.0 m(max)
+*  Angular range : 0-360 Degree
+*  Distance Resolution: 60mm
+*  Angular Resolution: 1 Degree
+
+*IMU [GY80]
+*  L3G4200D: Gyroscope
+*    Measurement range:± 500 dps
