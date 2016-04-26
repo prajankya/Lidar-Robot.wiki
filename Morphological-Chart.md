@@ -19,3 +19,8 @@ Storage | Cloud | __Hard Drives__ | SD Card | Hard drives are much more robust t
 Communication | __Wireless__ | Wired ||Wireless is better for larger area
 Communication to Remote GUI | RF | IR | __WIFI__ | Wireless communication with wifi is robust and long range
 Power conditioning | Transformer filter circuit | __Battery Eliminator circuit__ | Linear regulator circuit | UBEC is plug in circuit with very few loss, compared to other methods
+
+###Locomotion
+Sub function|Solution 1|Solution-2 | Solution-3 | Reason to choose
+------|----|-----|------|----------
+Receiving commands | __Arduino__ | Microprocessor | FPGA | It is very easy to use and works well with other circuits(Have 5v I/O and Protection on every pin
