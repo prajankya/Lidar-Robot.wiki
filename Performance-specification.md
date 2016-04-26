@@ -1,3 +1,5 @@
+Here we specify all the chosen solutions performance criterias.
+
 * Rplidar
  * Range: 0.2 m(min)
  * 6.0 m(max)
