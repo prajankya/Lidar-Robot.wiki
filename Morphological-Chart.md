@@ -37,4 +37,4 @@ Between  two acrylic sheet | __C Clamp__ | Screws and Nuts | Studs and screws | 
 
 After this, we revise all the solutions to combine and integrate in one.
 
-[Next >> Morphological Chart Revision 2}(https://github.com/prajankya/Lidar-Robot/wiki/Morphological-Chart-Revision-2)
+[Next >> Morphological Chart Revision 2](https://github.com/prajankya/Lidar-Robot/wiki/Morphological-Chart-Revision-2)
