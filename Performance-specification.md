@@ -8,3 +8,7 @@
 * IMU [GY80]
  * L3G4200D: Gyroscope
   * Measurement range:± 500 dps
+* Intel NUC DN2820
+ * Processor: Intel Celeron Processor N2820
+ * RAM : 1 GB
+ * HDD : 500GB
