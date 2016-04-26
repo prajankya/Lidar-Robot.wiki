@@ -4,3 +4,4 @@
 - [Morphological Chart](https://github.com/prajankya/Lidar-Robot/wiki/Morphological-Chart)
 - [Morphological Chart Revision 2](https://github.com/prajankya/Lidar-Robot/wiki/Morphological-Chart-Revision-2)
 - [Performance Specification](https://github.com/prajankya/Lidar-Robot/wiki/Performance-specification)
+- [Production Drawings](https://github.com/prajankya/Lidar-Robot/wiki/Production-Drawings)
