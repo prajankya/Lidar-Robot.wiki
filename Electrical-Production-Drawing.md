@@ -1,0 +1,1 @@
+![Schematic v2](https://raw.githubusercontent.com/wiki/prajankya/Lidar-Robot/base_circuit-v2.png)
