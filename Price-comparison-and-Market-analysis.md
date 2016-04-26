@@ -22,3 +22,14 @@ Vendor Link | Cost
 [tenettech](http://www.tenettech.com/product/1668/rotary-encoder) | 266
 [vishaworld](http://www.vishaworld.com/index.php/encoder-module/rotary-encoder-pot-detail) | 110
 [vishaworld](http://www.vishaworld.com/index.php/encoder-module/rotary-optical-encoder-module-detail) | 580
+
+
+###Battery Alarm
+
+Vendor Link | Cost
+------------|------
+[probots](http://probots.co.in/index.php?main_page=product_info&cPath=44&products_id=677#.VvOLZ2F95So)|250
+[hacktronics](http://hacktronics.co.in/home/1204-1-8s-lipo-battery-tester-and-voltmeter-low-voltage-alarm-indicator.html)|200 Out of stock
+[robu](http://robu.in/product/cell-checker-with-low-voltage-alarm-2s-8s-with-case/)|390 out of stock
+[robu](http://robu.in/product/lipo-voltage-checker-28s/)|290  out of stock
+[robokits](http://robokits.co.in/batteries-chargers/li-po-li-ion-1-6s-voltage-checker-cum-alarm)|280
