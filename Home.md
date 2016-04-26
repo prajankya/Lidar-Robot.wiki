@@ -12,6 +12,7 @@ Please follow the wiki in the **sidebar on _Right_**
 - [Morphological Chart Revision 2](https://github.com/prajankya/Lidar-Robot/wiki/Morphological-Chart-Revision-2)
 - [Performance Specification](https://github.com/prajankya/Lidar-Robot/wiki/Performance-specification)
 - [Production Drawings](https://github.com/prajankya/Lidar-Robot/wiki/Production-Drawings)
+- Testing Plan
 - Work Breakdown Structure
 - [Bill Of Materials](https://github.com/prajankya/Lidar-Robot/wiki/Bill-Of-Materials(BOM))
 - Price comparison and Market analysis
