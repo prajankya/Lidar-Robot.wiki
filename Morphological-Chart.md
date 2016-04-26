@@ -18,3 +18,4 @@ Managing Whole System | Player-Stage | Custom Program | __ROS__ | ROS has many a
 Storage | Cloud | __Hard Drives__ | SD Card | Hard drives are much more robust to use and widely popular because of there performance
 Communication | __Wireless__ | Wired ||Wireless is better for larger area
 Communication to Remote GUI | RF | IR | __WIFI__ | Wireless communication with wifi is robust and long range
+Power conditioning | Transformer filter circuit | __Battery Eliminator circuit__ | UBEC is plug in circuit with very few loss, compared to other methods
