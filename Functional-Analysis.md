@@ -34,3 +34,4 @@ Each function is to carried by a device in the system, either one or many. So fo
 
 This choosing of exact component from its function is done based on  Morphological Chart.
 
+[Next >> Morphological Chart](https://github.com/prajankya/Lidar-Robot/wiki/Morphological-Chart)
