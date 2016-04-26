@@ -14,3 +14,5 @@ Sub function|Solution 1|Solution-2 | Solution-3 | Reason to choose
 Signal  Receiving | Atmel | __Intel NUC__ | Raspberry Pi | It is a complete intel x86 CPU, making it much more powerful, with ram and wifi and Hard-disk.
 Generating Maps | Global Planner | Hector Mapping | __OpenSLAM GMapping__ | Open slam is much more versatile and works well with Laser based sensors(Lidar)
 Localization | __AMCL__ | Hector Localization | MRPT Localization | Advanced Monte Carlo Localization works well with Gmapping based Maps and also gets much more accurate results.
+Managing Whole System | Player-Stage | Custom Program | __ROS__ | ROS has many advantages over others
+Storage | Cloud | __Hard Drives__ | SD Card | Hard drives are much more robust to use and widely popular because of there performance
