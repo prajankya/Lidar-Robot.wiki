@@ -17,6 +17,8 @@ UBEC|1|robomart.com
 Screw Terminal|2|micro electricals
 Diode(1N4148)|4|New Gokhale Electronics
 
+
+##Mechanical
 COMPONENT|QUANTITY|VENDOR
 ---------|--------|------
 OMNI wheels|4|Robu.in
