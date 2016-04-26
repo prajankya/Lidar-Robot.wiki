@@ -26,3 +26,10 @@ Sub function|Solution 1|Solution-2 | Solution-3 | Reason to choose
 Receiving commands | __Arduino__ | Microprocessor | FPGA | It is very easy to use and works well with other circuits(Have 5v I/O and Protection on every pin)
 Amplifying | H-bridge | Relay operated | __Motor driver __ | It is a compact module specifically made for this very purpose.
 Converting electrical to Mechanical | solenoid | __Motor__ || Motor is Powerful and rotary, hence better than solenoid
+
+
+###Rigidity
+Sub function|Solution 1|Solution-2 | Solution-3 | Reason to choose
+------|----|-----|------|----------
+Between motor and base | L Clamp | __C Clamp__ | Screw and Nuts | C clamps are holding motor as well as base plate together
+Between  two acrylic sheet | __C Clamp__ | Screws and Nuts | Studs and screws | C clamps are holding both plates and Motors as said above
