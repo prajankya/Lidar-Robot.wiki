@@ -12,3 +12,4 @@ Odometry | __Castor Radial Sensor__ | Optical Flow Sensors | Rotary Encoder | Th
 Sub function|Solution 1|Solution-2 | Solution-3 | Reason to choose
 ------|----|-----|------|----------
 Signal  Receiving | Atmel | __Intel NUC__ | Raspberry Pi | It is a complete intel x86 CPU, making it much more powerful, with ram and wifi and Hard-disk.
+Generating Maps | Global Planner | __OpenSLAM GMapping__ | Hector Mapping | Open slam is much more versatile and works well with Laser based sensors(Lidar)
