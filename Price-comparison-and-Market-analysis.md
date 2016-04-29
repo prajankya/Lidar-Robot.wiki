@@ -33,3 +33,6 @@ Vendor Link | Cost
 [robu](http://robu.in/product/cell-checker-with-low-voltage-alarm-2s-8s-with-case/)|390 out of stock
 [robu](http://robu.in/product/lipo-voltage-checker-28s/)|290  out of stock
 [robokits](http://robokits.co.in/batteries-chargers/li-po-li-ion-1-6s-voltage-checker-cum-alarm)|280
+
+
+[Next >> - Fabrication](https://github.com/prajankya/Lidar-Robot/wiki/Fabrication)
