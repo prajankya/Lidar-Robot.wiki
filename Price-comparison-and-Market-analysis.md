@@ -35,4 +35,4 @@ Vendor Link | Cost
 [robokits](http://robokits.co.in/batteries-chargers/li-po-li-ion-1-6s-voltage-checker-cum-alarm)|280
 
 
-[Next >> - Fabrication](https://github.com/prajankya/Lidar-Robot/wiki/Fabrication)
+[Next >> Fabrication](https://github.com/prajankya/Lidar-Robot/wiki/Fabrication)
