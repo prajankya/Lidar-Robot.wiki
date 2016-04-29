@@ -35,4 +35,4 @@ Coming back to our problem statement, There are many thing to notice in the abov
 
 After the Requirements are analyzed, the next Step is Functional Analysis.
 
-[Next >> Functional Analysis](https://github.com/prajankya/Lidar-Robot/wiki/Functional-Analysis)
+[Next >> Gantt Chart](https://github.com/prajankya/Lidar-Robot/wiki/Gantt-Chart)
