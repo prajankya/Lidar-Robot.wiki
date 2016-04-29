@@ -10,6 +10,7 @@ Please follow the wiki in the **sidebar on _Right_**
 - [Functional Analysis](https://github.com/prajankya/Lidar-Robot/wiki/Functional-Analysis)
 - [Morphological Chart](https://github.com/prajankya/Lidar-Robot/wiki/Morphological-Chart)
 - [Morphological Chart Revision 2](https://github.com/prajankya/Lidar-Robot/wiki/Morphological-Chart-Revision-2)
+- Industrial Standards used
 - [Performance Specification](https://github.com/prajankya/Lidar-Robot/wiki/Performance-specification)
 - [Production Drawings](https://github.com/prajankya/Lidar-Robot/wiki/Production-Drawings)
 - Testing Plan
