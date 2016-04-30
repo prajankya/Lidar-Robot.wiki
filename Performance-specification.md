@@ -27,7 +27,7 @@ Here we specify all the chosen solutions performance criterias.
 * Screw & Nut
  * M4 for C Clamps
  * M3 for other fastening
- * M2 for Lidar Mounting
+ * M2.5 for Lidar Mounting
 * Material for base
  * Acrylic sheet with 6 mm thickness
 
