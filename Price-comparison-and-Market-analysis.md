@@ -35,12 +35,14 @@ Vendor Link | Cost
 [robokits](http://robokits.co.in/batteries-chargers/li-po-li-ion-1-6s-voltage-checker-cum-alarm)|280
 
 ###RPLIDAR
+
 Vendor Link | Cost
 ------------|------
 [protocentral](https://www.protocentral.com/lightimaging/950-rplidar-360-degree-laser-scanner-
 development-kit.html)|34,995
 [tenettech](http://www.tenettech.com/product/5833/rplidar-360-degree-laser-scanner-development-
 kit)|35,650
+[dfrobot](http://www.dfrobot.com/index.php?route=product/product&product_id=1125#.VpWrQRV96hc)|26496.51
 
 
 [Next >> Fabrication](https://github.com/prajankya/Lidar-Robot/wiki/Fabrication)
