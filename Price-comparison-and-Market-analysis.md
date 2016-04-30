@@ -34,5 +34,11 @@ Vendor Link | Cost
 [robu](http://robu.in/product/lipo-voltage-checker-28s/)|290  out of stock
 [robokits](http://robokits.co.in/batteries-chargers/li-po-li-ion-1-6s-voltage-checker-cum-alarm)|280
 
+###RPLIDAR
+Vendor Link | Cost
+------------|------
+[protocentral](https://www.protocentral.com/lightimaging/950-rplidar-360-degree-laser-scanner-
+development-kit.html)|34995
+
 
 [Next >> Fabrication](https://github.com/prajankya/Lidar-Robot/wiki/Fabrication)
