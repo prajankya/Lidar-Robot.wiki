@@ -38,7 +38,9 @@ Vendor Link | Cost
 Vendor Link | Cost
 ------------|------
 [protocentral](https://www.protocentral.com/lightimaging/950-rplidar-360-degree-laser-scanner-
-development-kit.html)|34995
+development-kit.html)|34,995
+[tenettech](http://www.tenettech.com/product/5833/rplidar-360-degree-laser-scanner-development-
+kit)|35,650
 
 
 [Next >> Fabrication](https://github.com/prajankya/Lidar-Robot/wiki/Fabrication)
