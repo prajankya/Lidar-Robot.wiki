@@ -44,5 +44,12 @@ development-kit.html)|34995
 kit)|35650
 [dfrobot](http://www.dfrobot.com/index.php?route=product/product&product_id=1125#.VpWrQRV96hc)|26496.51
 
+###IMU
+
+Vendor Link | Cost
+------------|------
+[sparkfun](https://www.sparkfun.com/products/10736)|4978.48
+[robokits](http://robokits.co.in/sensors/inertial-imu/9-degrees-of-freedom-razor-imu-with-ahrs-sparkfun)|3700
+
 
 [Next >> Fabrication](https://github.com/prajankya/Lidar-Robot/wiki/Fabrication)
