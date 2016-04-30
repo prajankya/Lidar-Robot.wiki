@@ -38,8 +38,10 @@ Vendor Link | Cost
 
 Vendor Link | Cost
 ------------|------
-[protocentral](https://www.protocentral.com/lightimaging/950-rplidar-360-degree-laser-scanner-
-development-kit.html) | 34995
+[Protocentral](https://www.protocentral.com/lightimaging/950-rplidar-360-degree-laser-scanner-development-kit.html) | 34995
+[Tenettech](http://www.tenettech.com/product/5833/rplidar-360-degree-laser-scanner-development-kit) | 35650
+[Dfrobot](http://www.dfrobot.com/index.php?route=product/product&product_id=1125#.VpWrQRV96hc) | 26496.51
+
 
 ###IMU
 
