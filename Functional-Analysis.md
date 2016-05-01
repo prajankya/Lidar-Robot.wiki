@@ -18,10 +18,14 @@ The Outputs are also the same way,
 - Material
 which are the processed outputs of the system.
 
+####This  is Black Box
+
+![White box Image](https://raw.githubusercontent.com/wiki/prajankya/Lidar-Robot/black%20box.png)
 
 After the black box, the next step is to generate white box.
 In this process black box is elaborated and inner __FUNCTIONS__ are derived.
-This is how our white box looks like,
+
+####This is  White Box
 
 ![White box Image](https://raw.githubusercontent.com/wiki/prajankya/Lidar-Robot/white_box.png)
 
