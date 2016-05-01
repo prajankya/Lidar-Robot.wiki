@@ -52,3 +52,32 @@ voltage|volt
 temperature|celsius
 magnetism|tesla
 
+###Coordinate Frame Conventions
+All coordinate frames should follow these conventions.
+
+###Chirality
+All systems are right handed. This means they comply with the right hand rule.
+
+###Axis Orientation
+In relation to a body the standard is:  
+- x forward  
+- y left  
+- z up
+
+For short-range Cartesian representations of geographic locations, use the east north up (ENU) convention:  
+* X east  
+* Y north  
+* Z up
+
+To avoid precision problems with large float32 values, it is recommended to choose a nearby origin such as your system's starting position.
+
+###Suffix Frames  
+In the case of cameras, there is often a second frame defined with a "_optical" suffix. This uses a slightly different convention:  
+* z forward  
+* x right  
+* y down
+
+For outdoor systems where it is desireable to work under the north east down [6] (NED) convention, define an appropriately transformed secondary frame with the "_ned" suffix:  
+* X north  
+* Y east  
+* Z down
