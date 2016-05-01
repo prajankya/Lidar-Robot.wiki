@@ -13,7 +13,7 @@ Please follow the wiki in the **sidebar on _Right_**
 - [Industrial Standards used](https://github.com/prajankya/Lidar-Robot/wiki/Industrial Standards used)
 - [Performance Specification](https://github.com/prajankya/Lidar-Robot/wiki/Performance specification)
 - [Production Drawings](https://github.com/prajankya/Lidar-Robot/wiki/Production-Drawings)
-- Testing Plan
+- [Testing Plan](https://github.com/prajankya/Lidar-Robot/wiki/Testing Plan)
 - [Work Breakdown Structure](https://github.com/prajankya/Lidar-Robot/wiki/Work-Breakdown-Structure)
 - [Bill Of Materials](https://github.com/prajankya/Lidar-Robot/wiki/Bill-Of-Materials(BOM))
 - [Price comparison and Market analysis](https://github.com/prajankya/Lidar-Robot/wiki/Price-comparison-and-Market-analysis)
