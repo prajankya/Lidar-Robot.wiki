@@ -8,9 +8,7 @@ Fabrication of castrol universal feedback is done in lathe machine using standar
 
 ##Programing
 
-#####standard is  used for programming
-
-###REP 105
+##REP 105
 This REP specifies naming conventions and semantic meaning for coordinate frames of mobile platforms used with ROS. 
-###REP 103
+##REP 103
 This REP provides a reference for the units and coordinate conventions used within ROS.
