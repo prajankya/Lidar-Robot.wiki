@@ -25,3 +25,6 @@ This REP provides a reference for the units and coordinate conventions used with
 
 ###UNITS
 We have chosen to standardize on SI units. These units are the most consistent international standard. SI units are maintained by Bureau International des Poids et Mesures.There is good documentation on Wikipedia for International System Of Units
+
+###Base Units
+These are the base units which are commonly used
