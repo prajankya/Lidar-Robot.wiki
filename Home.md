@@ -25,4 +25,4 @@ Please follow the wiki in the **sidebar on _Right_**
  - ROS Configuration
  - ROS Working
  - ROS Revision 2
-- References
+- [References](https://github.com/prajankya/Lidar-Robot/wiki/References)
