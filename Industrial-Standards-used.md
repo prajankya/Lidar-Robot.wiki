@@ -35,3 +35,20 @@ length|meter
 mass|kilogram
 time|second
 current|ampere
+
+###Derived Units
+SI defines seven base units and many derived units. If you are not using SI base units, you should use SI-derived units.
+Good documentation can be found on Wikipedia about SI derived units  
+
+Commonly used SI-derived units in ROS are:
+
+QUANTITY|UNIT
+--------|-----
+angle|radian
+frequency|hertz
+force|newton
+power|watt
+voltage|volt
+temperature|celsius
+magnetism|tesla
+
