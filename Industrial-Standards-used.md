@@ -105,3 +105,9 @@ This requires special mention only because it differs from a traditional compass
 ###Covariance Representation
 
 Linear
+
+    float64[9] linear_acceleration_covariance # 3x3 row major matrix in x, y, z order
+
+Angular
+
+    float64[9] angular_velocity_covariance # 3x3 row major matrix about x, y, z order with fixed axes
