@@ -1,7 +1,7 @@
 Every function in _Functional Analysis_ are analyzed with possible solutions and collected in this Morphological Chart.
 
 ###Sensing
-Sub function|Solution 1|Solution-2 | Solution-3 | Reason to choose
+Sub function|Solution-1|Solution-2 | Solution-3 | Reason to choose
 ------|----|-----|------|----------
 Surrounding Sensing | __Lidar__ | Kinect | Image Processing | More accurate and less processing required to get a 2D map.
 Obstacle Detection | Tactile Sensor | __Lidar__ | Proximity | Lidar is accurate with same sensor for surrounding, hence decreasing individual sensor cost
