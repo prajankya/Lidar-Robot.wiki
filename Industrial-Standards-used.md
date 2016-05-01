@@ -77,7 +77,23 @@ In the case of cameras, there is often a second frame defined with a "_optical" 
 * x right  
 * y down
 
-For outdoor systems where it is desireable to work under the north east down [6] (NED) convention, define an appropriately transformed secondary frame with the "_ned" suffix:  
+For outdoor systems where it is desireable to work under the north east down (NED) convention, define an appropriately transformed secondary frame with the "_ned" suffix:  
 * X north  
 * Y east  
 * Z down
+
+###Rotation Representation  
+There are many ways to represent rotations. The preferred order is listed below, along with rationale.  
+1 quaternion
+* Compact representation
+* No singularities
+
+2 rotation matrix
+* No singularities
+
+3 fixed axis roll, pitch, yaw about X, Y, Z axes respectively
+* No ambiguity on order
+* Used for angular velocities
+
+4 euler angles yaw, pitch, and roll about Z, Y, X axes respectively
+* Euler angles are generally discouraged due to having 24 'valid' conventions with different domains using different conventions by default.
