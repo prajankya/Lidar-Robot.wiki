@@ -97,3 +97,7 @@ There are many ways to represent rotations. The preferred order is listed below,
 
 4 euler angles yaw, pitch, and roll about Z, Y, X axes respectively
 * Euler angles are generally discouraged due to having 24 'valid' conventions with different domains using different conventions by default.
+
+By the right hand rule, the yaw component of orientation increases as the child frame rotates counter-clockwise, and for geographic poses, yaw is zero when pointing east.
+
+This requires special mention only because it differs from a traditional compass bearing, which is zero when pointing north and increments clockwise. Hardware drivers should make the appropriate transformations before publishing standard ROS messages.
