@@ -21,4 +21,4 @@ __ROS__ - The Robot Operating System (ROS) is a flexible framework for writing r
 ###Power conditioning
 __Battery Eliminator circuit__ - UBEC: Universal battery eliminator circuit is an electronic circuit designed to deliver electrical power to other circuitry without the need for multiple batteries.
 
-[Next >> Performance Specification](https://github.com/prajankya/Lidar-Robot/wiki/Performance-specification)
+[Next >> Industrial Standards Used](https://github.com/prajankya/Lidar-Robot/wiki/Industrial%20Standards%20used)
