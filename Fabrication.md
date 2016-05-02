@@ -33,4 +33,4 @@ PCB        | Copper Clad Board | Toner Transfer and HCL,H2O2 Etching
 
 **Baseboard PCB** : The schematic circuit Diagram was made in Eagle software and then a file with .brd file was created, this file was printed on a photo print paper and later this circuit was pasted on the copper plate through heating process done using iron box, then the board was etched followed by drilling of holes ,placing of components and soldering them.
 
-[Next >> Castor Universal Feedback](https://github.com/prajankya/Lidar-Robot/wiki/Castor%20Universal%20Feedback)
+[Next >> Castor Universal Feedback](https://github.com/prajankya/Lidar-Robot/wiki/Casto-Universal-Feedback)
