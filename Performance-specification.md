@@ -7,14 +7,14 @@ Here we specify Performance Specification
  * The Bot should run for at least a 2 hours.           
 * fasteners           
  * holding the bot components firmly.         
-* Material for base.             
+* Material for base.                       
  * The Material must sustain Environmental impacts on it
  * Sustain weight of 4kg
-*C_clamp       
+*C_clamp                    
  *The clamp designed must hold the motor and synchronously hold the base plate's of bot.
-*communications
- *The communications between the bot and ros must be wireless Lan. 
-*NUC        
+*communications                
+ *The communications between the bot and ros must be wireless Lan.
+*NUC                               
  *The NUC used must have 1gb memory to save maps.           
  *it must also must have 1gb ram.       
- *power supply to NUC must be 12v.           
+ *power supply to NUC must be 12v.                                 
