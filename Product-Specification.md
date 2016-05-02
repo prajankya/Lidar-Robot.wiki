@@ -1,4 +1,4 @@
-Here we specify all the chosen solutions performance criterias.
+Here we specify Product Specification.
 
 * Rplidar
  * Range: 0.2 m(min)
