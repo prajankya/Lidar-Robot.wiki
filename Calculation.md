@@ -20,14 +20,12 @@ No load:1600 rpm
 Rated speed:1250 rpm
 
 ###Li-Po Battery  
-24 V Li-Po Battery is used to power BL-DC motor  
-UBEC
+24 V Li-Po Battery is used to power BL-DC motor
 
-NUC
+###UBEC
+for powering NUC 12 V is required so UBEC is used
 
 ###Toggle switch  
 15 A  is input for switch so used a 30 A rated switch
-
-Aesthetic board  
 
 
