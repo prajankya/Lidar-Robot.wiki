@@ -118,7 +118,7 @@ Six Dimensional
     # The orientation parameters use a fixed-axis representation.
     # In order, the parameters are:
     # (x, y, z, rotation about X axis, rotation about Y axis, rotation about Z axis)
-float64[36] covariance
+
 
 
 [Next >> Performance Specification](https://github.com/prajankya/Lidar-Robot/wiki/Performance-specification)
