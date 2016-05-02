@@ -8,5 +8,6 @@ Mapping, localization, and path-planning are some of the fundamental problems of
 
 >**L**idar **O**odometry **A**nd **M**apping (**L.O.A.M**)
 
-![base](https://raw.githubusercontent.com/wiki/prajankya/Lidar-Robot/base.png)
+![base]
+(https://raw.githubusercontent.com/wiki/prajankya/Lidar-Robot/base_thumb.png)
 [Next >> The Process we went Through](https://github.com/prajankya/Lidar-Robot/wiki/The-Process-we-went-Through)
