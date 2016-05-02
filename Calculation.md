@@ -1,9 +1,8 @@
 #Mechanical
 
-Complete bot dimension  
-Diagonal measurement of bot is 728 mm
+Complete bot
 
-
+stress on base plate is 0.00016872 N/mm^2
 C-clamp
 full length:326 mm
 width 100 mm
