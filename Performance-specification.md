@@ -14,7 +14,7 @@ Here we specify Performance Specification
  *The clamp designed must hold the motor and synchronously hold the base plate's of bot.
 *communications
  *The communications between the bot and ros must be wireless Lan. 
-*NUC
- *The NUC used must have 1gb memory to save maps.
- *it must also must have 1gb ram
- *power supply to NUC must be 12v
+*NUC        
+ *The NUC used must have 1gb memory to save maps.           
+ *it must also must have 1gb ram.       
+ *power supply to NUC must be 12v.           
