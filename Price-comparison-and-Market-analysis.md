@@ -1,3 +1,5 @@
+#Price comparison and Market analysis
+
 This is to compare costs of a component available from various vendors
 
 ###Encoder
