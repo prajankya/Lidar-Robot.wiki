@@ -1,10 +1,10 @@
 #Mechanical
 
-Base plate
+###Base plate
 
 stress on base plate is 0.00016872 N/mm<sup>2</sup>
 
-C-clamp
+###C-clamp
 
 stress on each clamp is 0.001814  N/mm<sup>2</sup>
 
