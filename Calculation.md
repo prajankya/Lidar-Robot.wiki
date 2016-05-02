@@ -11,19 +11,13 @@ stress on each clamp is 0.001814  N/mm<sup>2</sup>
 Motor Speed  
 No load:1600 rpm  
 Rated speed:1250 rpm
-castor universal feedback
-
-RP-Lidar base stand
-
 
 #Electrical
 
-PCB board
+###PCB board
 
-Motor
-
-Li-Po Battery
-
+###Li-Po Battery  
+24 V Li-Po Battery is used to power BL-DC motor  
 UBEC
 
 NUC
