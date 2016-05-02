@@ -1,4 +1,6 @@
-#Mechanical
+#Work Breakdown Structure
+
+##Mechanical
 
 ###Building Base
 Components|In charge|Duration
