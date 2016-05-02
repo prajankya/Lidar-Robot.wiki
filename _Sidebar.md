@@ -15,4 +15,4 @@
 - [Castor Universal Feedback](https://github.com/prajankya/Lidar-Robot/wiki/Castor Universal Feedback)
 - [Project Invesment](https://github.com/prajankya/Lidar-Robot/wiki/Project-Invesment)
 - [Revisions](#)
-- [References](https://github.com/prajankya/Lidar-Robot/wiki/References)i/Work-Breakdown-Structure)
+- [References](https://github.com/prajankya/Lidar-Robot/wiki/References)
