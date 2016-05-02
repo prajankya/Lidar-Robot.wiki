@@ -1,8 +1,8 @@
 Here we specify Performance Specification
 
-* Rplidar              
-  *The Range must be 4m
- *the angular range must be 360 degree.        
+* Rplidar                                
+   *The Range must be 4m
+ *The angular range must be 360 degree.                                                  
 * Power supply
  * The Bot should run for at least a 2 hours.           
 * fasteners           
