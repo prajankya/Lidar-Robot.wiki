@@ -1,20 +1,20 @@
 Here we specify Performance Specification
 
 * Rplidar                                
- * The Range must be 4m.
- * The angular range must be 360 degree.                                                  
+  * The Range must be 4m.
+  * The angular range must be 360 degree.                                                  
 * Power supply
- * The Bot should run for at least a 2 hours.           
+  * The Bot should run for at least a 2 hours.           
 * fasteners           
- * holding the bot components firmly.         
+  * holding the bot components firmly.         
 * Material for base.                       
- * The Material must sustain Environmental impacts on it.
- * Sustain weight of 4kg
+  * The Material must sustain Environmental impacts on it.
+  * Sustain weight of 4kg
 * C_clamp                    
- * The clamp designed must hold the motor and synchronously hold the base plate's of bot.
+  * The clamp designed must hold the motor and synchronously hold the base plate's of bot.
 * Communications                 
- * The communications between the bot and ros must be wireless Lan.
+  * The communications between the bot and ros must be wireless Lan.
 * NUC                               
- * The NUC used must have 1gb memory to save maps.           
- * it must also must have 1gb ram.       
- * power supply to NUC must be 12v.                                 
+  * The NUC used must have 1gb memory to save maps.           
+  * it must also must have 1gb ram.       
+  * power supply to NUC must be 12v.                                 
