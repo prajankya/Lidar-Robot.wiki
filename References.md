@@ -10,3 +10,4 @@ http://www.bipm.org/en/home/
 [imu_9dof]http://wiki.ros.org/        
 [imu-gy-80]http://selfbuilt.net/shop/gy-80-inertial-management-unit       
 [Arduino]https://www.arduino.cc/en/main/arduinoBoardUno
+[Omni wheel]https://en.wikipedia.org/wiki/Omni_wheel
