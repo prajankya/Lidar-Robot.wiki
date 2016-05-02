@@ -8,13 +8,16 @@ stress on base plate is 0.00016872 N/mm<sup>2</sup>
 
 stress on each clamp is 0.001814  N/mm<sup>2</sup>
 
-Motor Speed  
-No load:1600 rpm  
-Rated speed:1250 rpm
 
 #Electrical
 
-###PCB board
+###PCB board  
+Current is 0.8A so track width is 40 mill
+
+
+###Motor Speed  
+No load:1600 rpm  
+Rated speed:1250 rpm
 
 ###Li-Po Battery  
 24 V Li-Po Battery is used to power BL-DC motor  
