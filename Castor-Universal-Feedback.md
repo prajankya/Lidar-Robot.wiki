@@ -15,5 +15,4 @@ Wheel encoder consists of 3 pins , 1 pin for ground and 2 for input pins these p
 ![feed back](https://raw.githubusercontent.com/wiki/prajankya/Lidar-Robot/feedback.png)
  
 
-
-[Next >> References](https://github.com/prajankya/Lidar-Robot/wiki/References)
+[Next >> Project Invesment](https://github.com/prajankya/Lidar-Robot/wiki/Project-Invesment)
