@@ -19,5 +19,6 @@ Please follow the wiki in the **sidebar on _Right_**
 - [Price comparison and Market analysis](https://github.com/prajankya/Lidar-Robot/wiki/Price-comparison-and-Market-analysis)
 - [Fabrication](https://github.com/prajankya/Lidar-Robot/wiki/Fabrication)
 - [Castor Universal Feedback](https://github.com/prajankya/Lidar-Robot/wiki/Castor Universal Feedback)
+- [Next >> References](https://github.com/prajankya/Lidar-Robot/wiki/References)
 - [Revisions](#)
 - [References](https://github.com/prajankya/Lidar-Robot/wiki/References)
