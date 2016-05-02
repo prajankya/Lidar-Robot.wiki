@@ -1,4 +1,4 @@
-Revision 2 is when we have choosen solutions from morphological chart, and now we have to combine and revise the choice based on there other important characteristics while keeping whole system in mind, instead of only the function in previous step.
+**Revision 2** is when we have choosen solutions from morphological chart, and now we have to combine and revise the choice based on there other important characteristics while keeping whole system in mind, instead of only the function in previous step.
 
 ###Obstacle detection and surrounding sensing 
 __Rp lidar 360°__ - is preferred as the Lidar than IR and PROXIMITY sensor because  A laser scanner development kit with omnidirectional laser scan,it works on the principle  of laser triangular whose speed is very high, it is the ideal sensor for robot localization, mapping & obstacle detection and safety ,it has the range of 6 meters ,1 degree angular resolution,5v power supply.
