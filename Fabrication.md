@@ -30,3 +30,5 @@ PCB        | Copper Clad Board | Toner Transfer and HCL,H2O2 Etching
 **Feedback base** : The materials used to fabricate this were Acrylic sheets and Aluminium plates with ball bearing, a three layered aluminium plates with ball bearing was connected to to a shaft with holes to pass the wires through it as so connect it to the arduino.
 
 **Baseboard PCB** : The schematic circuit Diagram was made in Eagle software and then a file with .brd file was created, this file was printed on a photo print paper and later this circuit was pasted on the copper plate through heating process done using iron box, then the board was etched followed by drilling of holes ,placing of components and soldering them.
+
+[Next >> Castor Universal Feedback](https://github.com/prajankya/Lidar-Robot/wiki/Castor%20Universal%20Feedback)
