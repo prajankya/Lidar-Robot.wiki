@@ -47,15 +47,4 @@ imu|Prajankya|5Days
 Aesthetic foam Circuit|Prajankya,Darshan|3Days
 
 
-
-
-
-
-
- 
- 
-
-
-
-
- 
+[Next >> Bill Of Materials(BOM)](https://github.com/prajankya/Lidar-Robot/wiki/Bill-Of-Materials(BOM))
