@@ -2,15 +2,9 @@
 
 Complete bot
 
-stress on base plate is 0.00016872 N/mm^2
+stress on base plate is 0.00016872 N/mm<sup>2</sup>
 C-clamp
-full length:326 mm
-width 100 mm
-thickness 6 mm
-
-114
-98
-
+stress on each clamp is 0.001814  N/mm<sup>2</sup>
 Motor Speed
 
 castor universal feedback
