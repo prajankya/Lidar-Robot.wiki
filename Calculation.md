@@ -25,7 +25,8 @@ UBEC
 
 NUC
 
-Toggle switch
+###Toggle switch  
+15 A  is input for switch so used a 30 A rated switch
 
 Aesthetic board  
 
