@@ -8,3 +8,4 @@ Circuit schematic which has got Arduino mega as the main controller, which is co
 
 [![Schematic v2](https://raw.githubusercontent.com/wiki/prajankya/Lidar-Robot/base_circuit-v2.png)](https://raw.githubusercontent.com/wiki/prajankya/Lidar-Robot/base_circuit-v2.png)
 
+[Next >> Testing Plan](https://github.com/prajankya/Lidar-Robot/wiki/Testing%20Plan)
