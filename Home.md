@@ -11,6 +11,7 @@ Please follow the wiki in the **sidebar on _Right_**
 - [Performance Specification](https://github.com/prajankya/Lidar-Robot/wiki/Performance specification)
 - [Morphological Chart](https://github.com/prajankya/Lidar-Robot/wiki/Morphological-Chart)
 - [Morphological Chart Revision 2](https://github.com/prajankya/Lidar-Robot/wiki/Morphological-Chart--REVISION-2)
+- [Calculation](https://github.com/prajankya/Lidar-Robot/wiki/Calculation)
 - [Industrial Standards used](https://github.com/prajankya/Lidar-Robot/wiki/Industrial Standards used)
 - [Product Specification](https://github.com/prajankya/Lidar-Robot/wiki/Product-Specification)
 - [Production Drawings](https://github.com/prajankya/Lidar-Robot/wiki/Production-Drawings)
