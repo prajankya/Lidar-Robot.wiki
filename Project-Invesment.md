@@ -16,3 +16,5 @@ Wires |500/-
 Other electronics|1000/-
 GPU|42000/-
  Total :|203000/-
+
+[Next >> References](https://github.com/prajankya/Lidar-Robot/wiki/References)
