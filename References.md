@@ -7,4 +7,5 @@ http://www.bipm.org/en/home/
 [ROS]http://www.ros.org/
 [Documentation]http://wiki.ros.org/
 [loam_continuous]http://wiki.ros.org/loam_continuous     
-[imu_9dof]http://wiki.ros.org/
+[imu_9dof]http://wiki.ros.org/        
+[imu-gy-80]http://selfbuilt.net/shop/gy-80-inertial-management-unit
