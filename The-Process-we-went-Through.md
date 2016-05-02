@@ -22,6 +22,7 @@ Should be able to stop on emergency | 6 | Demand
 Power backup should be good | 8 | Demand
 The device could be manually overridden at any point of time | 8 | Demand
 Could be controlled or monitored remotely | 8 | Demand
+The device should be aesthetically appealing|7|wish
 Notice the third column, it bifurcates the requirements into two according to their importance rating, where if the importance <= 5 it is considered as a wish and if its more than 5 then Demand.
 
 This analysis led us to "Abstraction" of the above "Problem statement"
