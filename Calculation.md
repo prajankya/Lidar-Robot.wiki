@@ -1,6 +1,7 @@
 #Mechanical
 
-Complete bot dimension
+Complete bot dimension  
+Diagonal measurement of bot is 728 mm
 
 
 C-clamp
