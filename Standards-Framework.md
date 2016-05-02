@@ -21,7 +21,7 @@ In words it means:
 The map frame is the parent of odom, and odom is the parent of base_link. Although intuition would say that both map and odom should be attached to base_link, this is not allowed because each frame can only have one parent.
 
 
-**REP 103**  
+###REP 103
 This REP provides a reference for the units and coordinate conventions used within ROS.
 
 
