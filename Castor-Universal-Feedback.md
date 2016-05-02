@@ -12,7 +12,7 @@ The feedback consists of a wheel which is always in contact to the ground,a rota
 Wheel encoder consists of 3 pins , 1 pin for ground and 2 for input pins these pins are connected to the 3 Bearing blocks respectively Shaft encoder  is also an rotary encoder which has 3 pins.all this 6 pins are connected to arduino via 6 pin connecter.
 
 #solidworks rendered image of Universal Odometry Feedback
-![feed back](https://raw.githubusercontent.com/wiki/prajankya/Lidar-Robot/feedback.png)
+[![feed back](https://raw.githubusercontent.com/wiki/prajankya/Lidar-Robot/feedback_thumb.png)](https://raw.githubusercontent.com/wiki/prajankya/Lidar-Robot/feedback.png)
  
 
 [Next >> Project Invesment](https://github.com/prajankya/Lidar-Robot/wiki/Project-Invesment)
