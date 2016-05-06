@@ -3,6 +3,6 @@ The robot was fabricated, tested  and was working perfectly in indoor environmen
 
 
 ##Reviews
-Prof Arun Giryapur(HOD of Automation and Robotics BVBCET) "Aesthetics is good"
-Prof Praveen Petkar(Faculty Coordinator at Learning Factor BVBCET ) "Its Great,it was one of Best Projects in the college till date"
+Prof Arun Giryapur(HOD of Automation and Robotics BVBCET) "Aesthetics is good".    
+Prof Praveen Petkar(Faculty Coordinator at Learning Factor BVBCET ) "Its Great,it was one of Best Projects in the college till date".
  
