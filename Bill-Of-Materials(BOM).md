@@ -23,15 +23,11 @@ Diode(1N4148)|4|New Gokhale Electronics
 ##Mechanical
 COMPONENT|QUANTITY|VENDOR
 ---------|--------|------
-OMNI wheels|4|Robu.in
-Pulley shaft|4|Fabricated
-L-clamp|4|Fabricated
-Studs 2 1/2|35|Asian hardware
-Studs  150mm|4|rupa metals
+OMNI wheels|4|Robu.in 
+C-clamp|4|Fabricated
 Base board|2|Fabricated
 Screws and Nuts(M4)|78|Asian hardware
-OMNI shaft|4|rupa metals
-motor shaft|4|rupa metals
-Timer pulley sleeve|8|Fabricated
+Motor shaft|4|Fabricated
+
 
 [Next >> Price Comparison and Market Analysis](https://github.com/prajankya/Lidar-Robot/wiki/Price-comparison-and-Market-analysis)
