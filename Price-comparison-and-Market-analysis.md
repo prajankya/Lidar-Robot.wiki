@@ -36,7 +36,7 @@ Vendor Link | Cost
 [robu](http://robu.in/product/lipo-voltage-checker-28s/)|290  out of stock
 [robokits](http://robokits.co.in/batteries-chargers/li-po-li-ion-1-6s-voltage-checker-cum-alarm)|280
 
-###RPLIDAR
+###RPLidar
 
 Vendor Link | Cost
 ------------|------
@@ -53,10 +53,18 @@ Vendor Link | Cost
 [robokits](http://robokits.co.in/sensors/inertial-imu/9-degrees-of-freedom-razor-imu-with-ahrs-sparkfun)|3700
 [amazon](http://www.amazon.in/L3G4200D-ADXL345-HMC5883L-BMP085-Module/dp/B014RTSW22/ref=sr_1_2?ie=UTF8&qid=1462017503&sr=8-2&keywords=10+dof+imu)|6095
 
-###MOTOR
+###Motors
 
 Vendor Link | Cost
 ------------|------
 [mechtex](http://www.mechtex.co.in/bldc-motor.html)|5000
+
+###POWER SUPPLY(UBEC)
+
+Vendor Link | Cost
+------------|------
+[robu](http://robu.in/shop/quanum-12v-5a-7-2-25-2v-dual-output-ubec/)|1,190
+[robu](http://robu.in/product/turnigy-3a-ubec-w-noise-reduction/)|515
+
 
 [Next >> Fabrication](https://github.com/prajankya/Lidar-Robot/wiki/Fabrication)
