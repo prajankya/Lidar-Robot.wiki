@@ -8,7 +8,7 @@ Base Bot is manufactured by following  SI unit standard. Model of bot is done in
 ###Castor universal feedback
 Fabrication of castor universal feedback is done in lathe machine using standard metric measurements,and CNC milling by using standard G-code and M-code.
 
-##Programing
+##Programming
 
 
 ###REP 105
