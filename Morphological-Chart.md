@@ -1,8 +1,8 @@
-#Morphological Chart
+# Morphological Chart
 
 Every function in _Functional Analysis_ are analyzed with possible solutions and collected in this Morphological Chart.
 
-###Sensing
+### Sensing
 
 Sub function|Solution-1|Solution-2 | Solution-3 | Reason to choose
 ------|----|-----|------|----------
@@ -11,7 +11,7 @@ Obstacle Detection | Tactile Sensor | __Lidar__ | Proximity | Lidar is accurate 
 Orientation | Gyroscope | Magnetometer | __IMU__ | IMU contains all three sensors as Accelerometer, magnetometer and gyroscope. We get better combined output with sensor fusion
 Odometry | __Castor Radial Sensor__ | Optical Flow Sensors | Rotary Encoder | This sensor is perfect for measuring Radius and Theta values, and more reliable and accurate than others
 
-###Processing
+### Processing
 
 Sub function|Solution 1|Solution-2 | Solution-3 | Reason to choose
 ------|----|-----|------|----------
@@ -24,7 +24,7 @@ Communication | __Wireless__ | Wired ||Wireless is better for larger area
 Communication to Remote GUI | RF | IR | __WIFI__ | Wireless communication with wifi is robust and long range
 Power conditioning | Transformer filter circuit | __Battery Eliminator circuit__ | Linear regulator circuit | UBEC is plug in circuit with very few loss, compared to other methods
 
-###Locomotion
+### Locomotion
 
 Sub function|Solution 1|Solution-2 | Solution-3 | Reason to choose
 ------|----|-----|------|----------
@@ -33,7 +33,7 @@ Amplifying | H-bridge | Relay operated | __Motor driver__ | It is a compact modu
 Converting electrical to Mechanical | solenoid | __Motor__ || Motor is Powerful and rotary, hence better than solenoid
 
 
-###Rigidity
+### Rigidity
 
 Sub function|Solution 1|Solution-2 | Solution-3 | Reason to choose
 ------|----|-----|------|----------
