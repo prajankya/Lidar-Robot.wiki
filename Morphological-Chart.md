@@ -3,6 +3,7 @@
 Every function in _Functional Analysis_ are analyzed with possible solutions and collected in this Morphological Chart.
 
 ###Sensing
+
 Sub function|Solution-1|Solution-2 | Solution-3 | Reason to choose
 ------|----|-----|------|----------
 Surrounding Sensing | __Lidar__ | Kinect | Image Processing | More accurate and less processing required to get a 2D map.
@@ -11,6 +12,7 @@ Orientation | Gyroscope | Magnetometer | __IMU__ | IMU contains all three sensor
 Odometry | __Castor Radial Sensor__ | Optical Flow Sensors | Rotary Encoder | This sensor is perfect for measuring Radius and Theta values, and more reliable and accurate than others
 
 ###Processing
+
 Sub function|Solution 1|Solution-2 | Solution-3 | Reason to choose
 ------|----|-----|------|----------
 Signal  Receiving | Atmel | __Intel NUC__ | Raspberry Pi | It is a complete intel x86 CPU, making it much more powerful, with ram and wifi and Hard-disk.
@@ -23,6 +25,7 @@ Communication to Remote GUI | RF | IR | __WIFI__ | Wireless communication with w
 Power conditioning | Transformer filter circuit | __Battery Eliminator circuit__ | Linear regulator circuit | UBEC is plug in circuit with very few loss, compared to other methods
 
 ###Locomotion
+
 Sub function|Solution 1|Solution-2 | Solution-3 | Reason to choose
 ------|----|-----|------|----------
 Receiving commands | __Arduino__ | Microprocessor | FPGA | It is very easy to use and works well with other circuits(Have 5v I/O and Protection on every pin)
@@ -31,6 +34,7 @@ Converting electrical to Mechanical | solenoid | __Motor__ || Motor is Powerful 
 
 
 ###Rigidity
+
 Sub function|Solution 1|Solution-2 | Solution-3 | Reason to choose
 ------|----|-----|------|----------
 Between motor and base | L Clamp | __C Clamp__ | Screw and Nuts | C clamps are holding motor as well as base plate together
