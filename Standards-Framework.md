@@ -1,17 +1,17 @@
 #Standards Framework
 
-##Mechanical
+## Mechanical
 
-###Base Bot
+### Base Bot
 Base Bot is manufactured by following  SI unit standard. Model of bot is done in solid works in SI standards measurement . The fabrication of the bot is done in CNC milling by using standard G-code and M-code.
 
-###Castor universal feedback
+### Castor universal feedback
 Fabrication of castor universal feedback is done in lathe machine using standard metric measurements,and CNC milling by using standard G-code and M-code.
 
-##Programming
+## Programming
 
 
-###REP 105
+### REP 105
 
 This REP specifies naming conventions and semantic meaning for coordinate frames of mobile platforms used with ROS.  
 This is the standard used in REP 105
@@ -21,14 +21,14 @@ In words it means:
 The map frame is the parent of odom, and odom is the parent of base_link. Although intuition would say that both map and odom should be attached to base_link, this is not allowed because each frame can only have one parent.
 
 
-###REP 103
+### REP 103
 This REP provides a reference for the units and coordinate conventions used within ROS.
 
 
-###UNITS
+### UNITS
 We have chosen to standardize on SI units. These units are the most consistent international standard. SI units are maintained by Bureau International des Poids et Mesures.There is good documentation on Wikipedia for International System Of Units
 
-###Base Units
+### Base Units
 These are the base units which are commonly used
 
 QUANTITY|UNIT
@@ -54,13 +54,13 @@ voltage|volt
 temperature|celsius
 magnetism|tesla
 
-###Coordinate Frame Conventions
+### Coordinate Frame Conventions
 All coordinate frames should follow these conventions.
 
-###Chirality
+### Chirality
 All systems are right handed. This means they comply with the right hand rule.
 
-###Axis Orientation
+### Axis Orientation
 In relation to a body the standard is:  
 - x forward  
 - y left  
@@ -73,7 +73,7 @@ For short-range Cartesian representations of geographic locations, use the east 
 
 To avoid precision problems with large float32 values, it is recommended to choose a nearby origin such as your system's starting position.
 
-###Suffix Frames
+### Suffix Frames
 In the case of cameras, there is often a second frame defined with a "_optical" suffix. This uses a slightly different convention:  
 * z forward  
 * x right  
@@ -84,7 +84,7 @@ For outdoor systems where it is desireable to work under the north east down (NE
 * Y east  
 * Z down
 
-###Rotation Representation
+### Rotation Representation
 There are many ways to represent rotations. The preferred order is listed below, along with rationale.  
 1 quaternion
 * Compact representation
@@ -104,7 +104,7 @@ By the right hand rule, the yaw component of orientation increases as the child 
 
 This requires special mention only because it differs from a traditional compass bearing, which is zero when pointing north and increments clockwise. Hardware drivers should make the appropriate transformations before publishing standard ROS messages.
 
-###Covariance Representation
+### Covariance Representation
 
 Linear
 
